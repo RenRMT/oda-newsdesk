@@ -1,10 +1,35 @@
 {
  "clusters": [
   {
+   "first_seen": "2026-11-24T14:27:31Z",
+   "headline": "",
+   "hook_angle": "",
+   "hot_score": 0.41,
+   "id": "6c97b5e3127a9a03",
+   "item_ids": [
+    "6c97b5e3127a9a03",
+    "9f32b2842941570d",
+    "05d808589d6cc5b7",
+    "22b1c00d1d9322b9"
+   ],
+   "last_seen": "2026-11-27T20:34:30Z",
+   "llm_status": "skipped",
+   "publishers": [
+    "reliefweb",
+    "alnap"
+   ],
+   "summary": "",
+   "tracks": [
+    "aid",
+    "data-ai"
+   ],
+   "velocity_24h": 0
+  },
+  {
    "first_seen": "2026-11-27T09:04:02Z",
    "headline": "",
    "hook_angle": "",
-   "hot_score": 0.283,
+   "hot_score": 0.199,
    "id": "40dd3d473fc8d123",
    "item_ids": [
     "40dd3d473fc8d123",
@@ -23,5 +48,5 @@
    "velocity_24h": 0
   }
  ],
- "generated": "2026-11-29T23:49:18+00:00"
+ "generated": "2026-11-30T16:41:30+00:00"
 }
