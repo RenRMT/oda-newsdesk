@@ -4,7 +4,7 @@
    "first_seen": "2026-11-24T14:27:31Z",
    "headline": "",
    "hook_angle": "",
-   "hot_score": 0.41,
+   "hot_score": 0.295,
    "id": "6c97b5e3127a9a03",
    "item_ids": [
     "6c97b5e3127a9a03",
@@ -29,7 +29,7 @@
    "first_seen": "2026-11-27T09:04:02Z",
    "headline": "",
    "hook_angle": "",
-   "hot_score": 0.199,
+   "hot_score": 0.144,
    "id": "40dd3d473fc8d123",
    "item_ids": [
     "40dd3d473fc8d123",
@@ -48,5 +48,5 @@
    "velocity_24h": 0
   }
  ],
- "generated": "2026-11-30T16:41:30+00:00"
+ "generated": "2026-12-01T08:27:02+00:00"
 }
