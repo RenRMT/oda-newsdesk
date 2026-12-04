@@ -4,7 +4,7 @@
    "first_seen": "2026-12-01T22:33:05Z",
    "headline": "",
    "hook_angle": "",
-   "hot_score": 0.42,
+   "hot_score": 0.335,
    "id": "391b055a3101f154",
    "item_ids": [
     "391b055a3101f154",
@@ -21,30 +21,7 @@
     "aid"
    ],
    "velocity_24h": 0
-  },
-  {
-   "first_seen": "2026-11-27T13:53:00Z",
-   "headline": "",
-   "hook_angle": "",
-   "hot_score": 0.064,
-   "id": "05d808589d6cc5b7",
-   "item_ids": [
-    "05d808589d6cc5b7",
-    "22b1c00d1d9322b9"
-   ],
-   "last_seen": "2026-11-27T20:34:30Z",
-   "llm_status": "skipped",
-   "publishers": [
-    "reliefweb",
-    "alnap"
-   ],
-   "summary": "",
-   "tracks": [
-    "aid",
-    "data-ai"
-   ],
-   "velocity_24h": 0
   }
  ],
- "generated": "2026-12-04T09:34:47+00:00"
+ "generated": "2026-12-04T20:30:44+00:00"
 }
