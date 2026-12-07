@@ -19446,6 +19446,22 @@
     }
    },
    "ts": "2026-12-07T16:45:24+00:00"
+  },
+  {
+   "digest": {
+    "backend": "ollama",
+    "cost_usd": null,
+    "input_tokens": 5516,
+    "items": 51,
+    "model": "llama3.1:8b",
+    "output_tokens": 956,
+    "status": "ok",
+    "stories": 1,
+    "week": "2026-W49"
+   },
+   "new_items": 0,
+   "sources": {},
+   "ts": "2026-12-07T17:29:35+00:00"
   }
  ]
 }
