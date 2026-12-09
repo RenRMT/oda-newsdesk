@@ -1,4 +1,28 @@
 {
- "clusters": [],
- "generated": "2026-12-08T23:18:12+00:00"
+ "clusters": [
+  {
+   "first_seen": "2026-12-08T05:01:00Z",
+   "headline": "",
+   "hook_angle": "",
+   "hot_score": 0.848,
+   "id": "2db739dd7e080f88",
+   "item_ids": [
+    "2db739dd7e080f88",
+    "aa4016426fa87101",
+    "8475bb6e6db3ad72"
+   ],
+   "last_seen": "2026-12-09T17:09:19Z",
+   "llm_status": "skipped",
+   "publishers": [
+    "reliefweb",
+    "reuters"
+   ],
+   "summary": "",
+   "tracks": [
+    "aid"
+   ],
+   "velocity_24h": 1
+  }
+ ],
+ "generated": "2026-12-09T18:45:27+00:00"
 }
