@@ -4,14 +4,15 @@
    "first_seen": "2026-12-08T05:01:00Z",
    "headline": "",
    "hook_angle": "",
-   "hot_score": 0.848,
+   "hot_score": 0.644,
    "id": "2db739dd7e080f88",
    "item_ids": [
     "2db739dd7e080f88",
     "aa4016426fa87101",
-    "8475bb6e6db3ad72"
+    "8475bb6e6db3ad72",
+    "af7f45ce4c89bcb7"
    ],
-   "last_seen": "2026-12-09T17:09:19Z",
+   "last_seen": "2026-12-10T13:37:54Z",
    "llm_status": "skipped",
    "publishers": [
     "reliefweb",
@@ -21,8 +22,8 @@
    "tracks": [
     "aid"
    ],
-   "velocity_24h": 1
+   "velocity_24h": 0
   }
  ],
- "generated": "2026-12-09T18:45:27+00:00"
+ "generated": "2026-12-10T20:40:32+00:00"
 }
