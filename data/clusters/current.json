@@ -1,13 +1,12 @@
 {
  "clusters": [
   {
-   "first_seen": "2026-12-09T17:09:19Z",
-   "headline": "South Sudan Faces Looming Famine Crisis, Threatening Hundreds of Thousands",
-   "hook_angle": "How can international efforts effectively address the complex interplay of conflict, climate change, and funding constraints driving this crisis?",
-   "hot_score": 0.088,
-   "id": "8475bb6e6db3ad72",
+   "first_seen": "2026-12-10T13:09:03Z",
+   "headline": "South Sudan Faces Famine Risk as Hunger Monitor Issues Warnings",
+   "hook_angle": "How can international aid organizations effectively address the complex interplay of conflict, climate change, and declining funding to prevent widespread famine in South Sudan?",
+   "hot_score": 0.075,
+   "id": "ce70efcee8f76e43",
    "item_ids": [
-    "8475bb6e6db3ad72",
     "ce70efcee8f76e43",
     "af7f45ce4c89bcb7",
     "c27d1f3e4816b546"
@@ -15,16 +14,16 @@
    "last_seen": "2026-12-10T17:03:16Z",
    "llm_status": "ok",
    "publishers": [
-    "reuters",
     "al-jazeera",
+    "reuters",
     "reliefweb"
    ],
-   "summary": "Multiple reports indicate that South Sudan is at risk of famine by 2027 due to ongoing conflict, drought, and climate change impacts. Coverage highlights the severity of the situation, with estimates of hundreds of thousands facing catastrophic hunger and a critical need for increased humanitarian aid.",
+   "summary": "A new report from multiple sources warns that several areas of South Sudan are at risk of famine by 2027 due to ongoing conflict, displacement, and climate change. This crisis is compounded by a worsening humanitarian situation, with over 80,000 people facing catastrophic hunger and a significant rise in malnutrition cases.",
    "tracks": [
     "aid"
    ],
    "velocity_24h": 0
   }
  ],
- "generated": "2026-12-16T15:53:12+00:00"
+ "generated": "2026-12-16T23:53:33+00:00"
 }
