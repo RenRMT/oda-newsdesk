@@ -1,14 +1,12 @@
 {
  "clusters": [
   {
-   "first_seen": "2026-12-08T05:01:00Z",
-   "headline": "Malnutrition Crisis Deepens in Sudan and South Sudan Amidst Drought and Aid Cuts",
-   "hook_angle": "Could increased investment in climate-resilient agriculture offer a sustainable solution to this escalating crisis?",
-   "hot_score": 0.21,
-   "id": "2db739dd7e080f88",
+   "first_seen": "2026-12-09T17:09:19Z",
+   "headline": "South Sudan Faces Looming Famine Crisis, Threatening Hundreds of Thousands",
+   "hook_angle": "How can international efforts effectively address the complex interplay of conflict, climate change, and funding constraints driving this crisis?",
+   "hot_score": 0.12,
+   "id": "8475bb6e6db3ad72",
    "item_ids": [
-    "2db739dd7e080f88",
-    "aa4016426fa87101",
     "8475bb6e6db3ad72",
     "ce70efcee8f76e43",
     "af7f45ce4c89bcb7",
@@ -17,16 +15,16 @@
    "last_seen": "2026-12-10T17:03:16Z",
    "llm_status": "ok",
    "publishers": [
-    "reliefweb",
     "reuters",
-    "al-jazeera"
+    "al-jazeera",
+    "reliefweb"
    ],
-   "summary": "Rising malnutrition rates and displacement are being driven by drought conditions and reduced humanitarian aid in Darfur, Sudan, and South Sudan. Multiple reports highlight the increasing risk of famine across South Sudan, fueled by conflict, climate change, and dwindling aid supplies.",
+   "summary": "Multiple reports indicate that South Sudan is at risk of famine by 2027 due to ongoing conflict, drought, and climate change impacts. Coverage highlights the severity of the situation, with estimates of hundreds of thousands facing catastrophic hunger and a critical need for increased humanitarian aid.",
    "tracks": [
     "aid"
    ],
    "velocity_24h": 0
   }
  ],
- "generated": "2026-12-14T22:04:35+00:00"
+ "generated": "2026-12-16T00:59:50+00:00"
 }
