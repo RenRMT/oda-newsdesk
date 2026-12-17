@@ -3,39 +3,39 @@
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "alnap": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "bond": {
-  "etag": "W/\"b6b7952bf0995b5b1ac19fcf5b80acd9\"",
+  "etag": "W/\"2be810946fade1d94cf8947fd9bd7c0d\"",
   "failures": 0,
-  "last_modified": "Wed, 16 Dec 2026 23:34:08 GMT",
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_modified": "Thu, 17 Dec 2026 11:30:09 GMT",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "cdac": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "cgd": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "clingendael": {
-  "failures": 91,
+  "failures": 92,
   "last_error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.clingendael.org/rss.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
   "last_status": "error"
  },
@@ -50,166 +50,166 @@
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "devinit": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "dra": {
   "etag": "\"d312e8e5b8fc2597a584766a2c7de427\"",
   "failures": 0,
   "last_modified": "Mon, 07 Dec 2026 14:00:27 GMT",
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "not_modified"
  },
  "gnews-aid-cuts": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "gnews-dutch-aid": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "gnews-humanitarian-ai": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "gnews-nl-os": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "government-nl": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "humdata-centre": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "icrc-law-policy": {
   "etag": null,
   "failures": 0,
-  "last_modified": "Wed, 16 Dec 2026 12:05:30 GMT",
-  "last_ok": "2026-12-16T23:53:33+00:00",
-  "last_status": "not_modified"
+  "last_modified": "Thu, 17 Dec 2026 07:02:37 GMT",
+  "last_ok": "2026-12-17T11:30:58+00:00",
+  "last_status": "ok"
  },
  "ictworks": {
-  "etag": "W/\"af5255ef3d10dd6a5206d4f0fab1d671-br\"",
+  "etag": "W/\"908010a51190d4709710e648da3fdb7c-br\"",
   "failures": 0,
-  "last_modified": "Tue, 15 Dec 2026 05:51:07 GMT",
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_modified": "Thu, 17 Dec 2026 05:30:59 GMT",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "merltech": {
   "etag": "\"71bef1d70d2d49df64804f2250ee78ec-gzip\"",
   "failures": 0,
   "last_modified": "Wed, 16 Dec 2026 10:42:25 GMT",
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "nethope": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "odi": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "oecd-dac": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "oneworld": {
   "etag": null,
   "failures": 0,
-  "last_modified": "Wed, 16 Dec 2026 19:55:52 GMT",
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_modified": "Thu, 17 Dec 2026 11:26:30 GMT",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "partos": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "reliefweb-data": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "reliefweb-policy": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "rijksoverheid-os": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "thebroker": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "tnh": {
-  "etag": "W/\"1797431052\"",
+  "etag": "W/\"1797506354\"",
   "failures": 0,
-  "last_modified": "Wed, 16 Dec 2026 14:24:12 GMT",
-  "last_ok": "2026-12-16T23:53:33+00:00",
-  "last_status": "not_modified"
+  "last_modified": "Thu, 17 Dec 2026 11:19:14 GMT",
+  "last_ok": "2026-12-17T11:30:58+00:00",
+  "last_status": "ok"
  },
  "tweedekamer": {
   "etag": null,
   "failures": 0,
   "last_modified": null,
-  "last_ok": "2026-12-16T23:53:33+00:00",
+  "last_ok": "2026-12-17T11:30:58+00:00",
   "last_status": "ok"
  },
  "un-news-humanitarian": {
   "etag": null,
-  "failures": 59,
+  "failures": 60,
   "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
   "last_modified": null,
   "last_ok": "2026-11-12T00:14:06+00:00",
@@ -217,10 +217,9 @@
  },
  "viceversa": {
   "etag": "\"63cf2fc651fd298649c922e30e5a6e2f\"",
-  "failures": 2,
-  "last_error": "ValueError: unparseable feed: <unknown>:2:119: not well-formed (invalid token)",
+  "failures": 0,
   "last_modified": "Tue, 15 Dec 2026 18:37:02 GMT",
-  "last_ok": "2026-12-16T00:59:50+00:00",
-  "last_status": "error"
+  "last_ok": "2026-12-17T11:30:58+00:00",
+  "last_status": "not_modified"
  }
 }
