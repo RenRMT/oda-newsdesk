@@ -1,29 +1,4 @@
 {
- "clusters": [
-  {
-   "first_seen": "2026-12-10T13:09:03Z",
-   "headline": "South Sudan Faces Famine Risk as Hunger Monitor Issues Warnings",
-   "hook_angle": "How can international aid organizations effectively address the complex interplay of conflict, climate change, and declining funding to prevent widespread famine in South Sudan?",
-   "hot_score": 0.059,
-   "id": "ce70efcee8f76e43",
-   "item_ids": [
-    "ce70efcee8f76e43",
-    "af7f45ce4c89bcb7",
-    "c27d1f3e4816b546"
-   ],
-   "last_seen": "2026-12-10T17:03:16Z",
-   "llm_status": "ok",
-   "publishers": [
-    "al-jazeera",
-    "reuters",
-    "reliefweb"
-   ],
-   "summary": "A new report from multiple sources warns that several areas of South Sudan are at risk of famine by 2027 due to ongoing conflict, displacement, and climate change. This crisis is compounded by a worsening humanitarian situation, with over 80,000 people facing catastrophic hunger and a significant rise in malnutrition cases.",
-   "tracks": [
-    "aid"
-   ],
-   "velocity_24h": 0
-  }
- ],
- "generated": "2026-12-17T11:30:58+00:00"
+ "clusters": [],
+ "generated": "2026-12-17T17:47:03+00:00"
 }
